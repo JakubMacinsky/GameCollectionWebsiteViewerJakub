@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title> Game Collection</title>
+    <title>GAME COLLECTION</title>
 
     <style>
         body {
@@ -31,7 +31,7 @@
 </head>
 <body>
 
-    <h1> Game Collection</h1>
+    <h1>GAME COLLECTION</h1>
 
     <input type="file" id="jsonFile" accept=".json" onchange="loadJSON()">
 
@@ -102,7 +102,7 @@
                     // Create a new row
                     const row = table.insertRow();
 
-                    // Display variables
+                    // Display variables and ignore imagePath
                     addCell(row, collector.id);
                     addCell(row, collector.username);
                     addCell(row, game.title);
